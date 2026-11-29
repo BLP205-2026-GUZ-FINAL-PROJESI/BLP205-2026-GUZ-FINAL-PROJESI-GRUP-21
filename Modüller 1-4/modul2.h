@@ -41,4 +41,8 @@ bool enqueue(Queue& q, const std::string& talep);
 bool dequeue(Queue& q, std::string& outTalep);
 bool peekQueue(const Queue& q, std::string& outTalep);
 void displayQueue(const Queue& q);
+#include "modul1.h"
+
+// Modul 2 Ana Menusu
+void modul2Menu();
  #endif
