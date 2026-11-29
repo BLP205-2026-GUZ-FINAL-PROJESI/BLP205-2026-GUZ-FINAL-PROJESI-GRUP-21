@@ -65,3 +65,87 @@ void displayStack(const StackNode* top) {
         sira++;
     }
 }
+
+// ==================== KUYRUK (QUEUE - FIFO) ====================
+
+// Kuyrugu baslangicta bos hale getiriyoruz
+void initQueue(Queue& q) {
+    q.front = nullptr;
+    q.rear = nullptr;
+}
+
+// Kuyrukta bekleyen eleman var mi diye bakiyoruz
+bool isQueueEmpty(const Queue& q) {
+    return q.front == nullptr;
+}
+
+// Kuyruktaki tum dugumleri sirayla silip bellegi rahat birakiyoruz
+void clearQueue(Queue& q) {
+    while (q.front != nullptr) {
+        QueueNode* silinecek = q.front;
+        q.front = q.front->next;
+        delete silinecek;
+    }
+    q.rear = nullptr;
+}
+
+// Yeni gelen talebi veya sirayi kuyrugun sonuna ekliyoruz (FIFO)
+bool enqueue(Queue& q, const std::string& talep) {
+    QueueNode* yeniDugum = new QueueNode;
+    yeniDugum->talepBilgisi = talep;
+    yeniDugum->next = nullptr;
+
+    if (q.rear == nullptr) {
+        // Kuyruk bossa ilk eleman hem bas hem son olur
+        q.front = yeniDugum;
+        q.rear = yeniDugum;
+    }
+    else {
+        q.rear->next = yeniDugum;
+        q.rear = yeniDugum;
+    }
+    return true;
+}
+
+// Sirasi gelen ilk talebi kuyrugun basindan alip cikariyoruz
+bool dequeue(Queue& q, std::string& outTalep) {
+    if (q.front == nullptr) {
+        return false; // Bos kuyruktan eleman cikarilamaz
+    }
+    QueueNode* silinecek = q.front;
+    outTalep = silinecek->talepBilgisi;
+    q.front = q.front->next;
+
+    // Son eleman da ciktiysa rear isaretcisini de sifirlamayi unutmuyoruz
+    if (q.front == nullptr) {
+        q.rear = nullptr;
+    }
+
+    delete silinecek;
+    return true;
+}
+
+// Kuyruktan cikarmadan sirada ilk kimin/hangi talebin olduguna bakiyoruz
+bool peekQueue(const Queue& q, std::string& outTalep) {
+    if (q.front == nullptr) {
+        return false;
+    }
+    outTalep = q.front->talepBilgisi;
+    return true;
+}
+
+// Kuyruktaki tum bekleyenleri bastan sona dogru listeliyoruz
+void displayQueue(const Queue& q) {
+    if (q.front == nullptr) {
+        std::cout << "Bekleyen sira/talep su an bos.\n";
+        return;
+    }
+
+    const QueueNode* gezici = q.front;
+    int sira = 1;
+    while (gezici != nullptr) {
+        std::cout << sira << ". " << gezici->talepBilgisi << "\n";
+        gezici = gezici->next;
+        sira++;
+    }
+}
