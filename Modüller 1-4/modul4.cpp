@@ -224,8 +224,7 @@ void modul4() {
     } while (secim != 0);
 }
 
-// Bagimsiz test icin main. Ana programa entegre ederken main silinecek!
-int main() {
+// yalnizca modul4() fonksiyonunu ana menuden cagirma
     int secim;
     do {
         cout << "\n  ------------------------------------------------------------\n";
@@ -236,4 +235,3 @@ int main() {
         if (secim == 4) modul4();
     } while (secim != 0);
     return 0;
-}
