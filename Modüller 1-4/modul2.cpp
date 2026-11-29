@@ -149,3 +149,109 @@ void displayQueue(const Queue& q) {
         sira++;
     }
 }
+
+// ==================== MODUL 2 MENUSU ====================
+
+// Yigin ve kuyruk islemlerini tek menude toplayan fonksiyon
+void modul2Menu() {
+    StackNode* stackTop;
+    Queue kuyruk;
+
+    initStack(stackTop);
+    initQueue(kuyruk);
+
+    int secim = -1;
+    while (secim != 0) {
+        std::cout << "\n--- [MODUL 2: YIGIN (STACK) & KUYRUK (QUEUE)] ---\n";
+        std::cout << "1. Yigina Islem Ekle (Push)\n";
+        std::cout << "2. Yigindaki En Son Islemi Gor (Peek)\n";
+        std::cout << "3. Yigindaki En Son Islemi Geri Al / Cikar (Pop)\n";
+        std::cout << "4. Tum Yigin Gecmisini Listele\n";
+        std::cout << "5. Kuyruga Yeni Sira / Talep Ekle (Enqueue)\n";
+        std::cout << "6. Kuyruktaki Siradaki Ilk Talebi Gor (Peek)\n";
+        std::cout << "7. Kuyruktaki Siradaki Ilk Talebi Isleme Al / Cikar (Dequeue)\n";
+        std::cout << "8. Tum Kuyrugu Listele\n";
+        std::cout << "9. Yigin ve Kuyrugu Temizle\n";
+        std::cout << "0. Ana Menuye Don\n";
+
+        secim = okuTamSayi("Alt Seciminiz: ");
+
+        std::string veri;
+        switch (secim) {
+        case 1: {
+            veri = okuMetin("Eklenecek islem aciklamasi: ");
+            pushStack(stackTop, veri);
+            std::cout << "[+] Islem yigina eklendi.\n";
+            break;
+        }
+        case 2: {
+            if (peekStack(stackTop, veri)) {
+                std::cout << "[i] En ustteki islem: " << veri << "\n";
+            }
+            else {
+                std::cout << "[!] Yigin su an bos.\n";
+            }
+            break;
+        }
+        case 3: {
+            if (popStack(stackTop, veri)) {
+                std::cout << "[-] Yigindan cikarilan islem: " << veri << "\n";
+            }
+            else {
+                std::cout << "[!] Cikarilacak islem yok, yigin bos.\n";
+            }
+            break;
+        }
+        case 4: {
+            std::cout << "\n--- Yigin Islem Gecmisi (LIFO) ---\n";
+            displayStack(stackTop);
+            break;
+        }
+        case 5: {
+            veri = okuMetin("Kuyruga eklenecek sira/talep bilgisi: ");
+            enqueue(kuyruk, veri);
+            std::cout << "[+] Talep kuyrugun sonuna eklendi.\n";
+            break;
+        }
+        case 6: {
+            if (peekQueue(kuyruk, veri)) {
+                std::cout << "[i] Kuyrukta siradaki ilk talep: " << veri << "\n";
+            }
+            else {
+                std::cout << "[!] Kuyruk su an bos.\n";
+            }
+            break;
+        }
+        case 7: {
+            if (dequeue(kuyruk, veri)) {
+                std::cout << "[-] Isleme alinan / cikarilan talep: " << veri << "\n";
+            }
+            else {
+                std::cout << "[!] Isleme alinacak talep yok, kuyruk bos.\n";
+            }
+            break;
+        }
+        case 8: {
+            std::cout << "\n--- Bekleyen Kuyruk Listesi (FIFO) ---\n";
+            displayQueue(kuyruk);
+            break;
+        }
+        case 9: {
+            clearStack(stackTop);
+            clearQueue(kuyruk);
+            std::cout << "[+] Yigin ve kuyruk bellegi temizlendi.\n";
+            break;
+        }
+        case 0: {
+            clearStack(stackTop);
+            clearQueue(kuyruk);
+            std::cout << "Ana menuye donuluyor...\n";
+            break;
+        }
+        default: {
+            std::cout << "[!] Gecersiz secim, 0 ile 9 arasinda bir sayi giriniz.\n";
+            break;
+        }
+        }
+    }
+}
