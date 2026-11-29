@@ -1,4 +1,4 @@
-// Suan henuz modul 1, 3 ve 4'ü derleyebiliyor, modullerini yukleyen arkadaslar icin duzenleme yapildi
+// Takimim için 1-4 tum modulleri ekledim. modul#Menu seklinde herkesin kendi modulunu kontrol etmesini istiyorum.
 // Grup ana menuyu birlestirirken bu dosya ortak main.cpp ile degistirilecek.
 
 #include <iostream>
@@ -27,9 +27,7 @@ int main() {
         switch (secim) {
             case 1: modul1Menu(); break;
             case 3: modul3Menu(); break;
-            case 2:
-                cout << "[!] Bu modul henuz eklenmedi." << endl;
-                break;
+            case 2: modul2Menu(); break;
             case 4: modul4Menu(); break;
             case 0:
                 break;
