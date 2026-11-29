@@ -21,5 +21,24 @@ bool peekStack(const StackNode* top, std::string& outAciklama);
 // Adim C: Yigindan en ustteki elemani cikarma ve tum yigini listeleme
 bool popStack(StackNode*& top, std::string& outAciklama);
 void displayStack(const StackNode* top);
+// Kuyruk (Queue - FIFO) yapisinda her bir sirayi/talebi tutacak dugum yapisi
+struct QueueNode {
+    std::string talepBilgisi;
+    QueueNode* next;
+};
 
-#endif
+// Kuyruk basini (front) ve sonunu (rear) birlikte tutan yapi
+struct Queue {
+    QueueNode* front;
+    QueueNode* rear;
+};
+
+// --- Kuyruk (Queue) Fonksiyonlari ---
+void initQueue(Queue& q);
+bool isQueueEmpty(const Queue& q);
+void clearQueue(Queue& q);
+bool enqueue(Queue& q, const std::string& talep);
+bool dequeue(Queue& q, std::string& outTalep);
+bool peekQueue(const Queue& q, std::string& outTalep);
+void displayQueue(const Queue& q);
+ #endif
