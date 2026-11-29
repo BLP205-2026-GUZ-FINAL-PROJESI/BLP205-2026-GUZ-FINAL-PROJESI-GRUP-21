@@ -3,7 +3,7 @@
 
 #include <iostream>
 #include "modul1.h"
-// #include "modul2.h"
+#include "modul2.h"
 #include "modul3.h"
 #include "modul4.h"
 using namespace std;
