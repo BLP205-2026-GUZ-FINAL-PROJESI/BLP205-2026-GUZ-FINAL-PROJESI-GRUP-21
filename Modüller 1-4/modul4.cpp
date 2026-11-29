@@ -181,7 +181,7 @@ void dijkstra(int baslangic, int hedef) {
 
 //Modul menusu
 
-void modul4() {
+void modul4Menu() {
     int secim;
     do {
         cout << "\n  --- [MODUL 4: GRAF (GRAPH) VERI YAPISI & KAMPUS ROTA ANALIZI] ---\n";
