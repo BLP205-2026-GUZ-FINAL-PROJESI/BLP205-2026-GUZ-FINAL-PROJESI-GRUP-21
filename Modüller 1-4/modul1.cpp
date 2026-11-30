@@ -4,7 +4,7 @@
 // ********** Dosya revize edildi (30.11.26)... .h ve diger dosyalarla integrasyonu YINE duzeltildi.
 // ********* Dosya kismen tamamlandi (30.11.26): araya ekleme, silme, analiz, duyuru ve dosya islemleri eklendi...
 // ******** Ya ilahe kuvvetu illahe kuvvetu illa billah... (30.11.26)
-// ******* 30.11.26 !!!!!!!!!
+// ******* 30.11.26 !!!!!!!!
 
 #include <iostream>
 #include <iomanip>
