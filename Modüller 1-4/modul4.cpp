@@ -222,7 +222,6 @@ void modul4Menu() {
                 cout << "  [!] Gecersiz secim.\n";
         }
     } while (secim != 0);
-}
 
 // yalnizca modul4() fonksiyonunu ana menuden cagirma
     int secim;
@@ -235,3 +234,4 @@ void modul4Menu() {
         if (secim == 4) modul4();
     } while (secim != 0);
     return 0;
+}
