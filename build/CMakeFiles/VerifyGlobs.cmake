@@ -5,7 +5,11 @@ cmake_policy(SET CMP0009 NEW)
 # SOURCES at CMakeLists.txt:6 (file)
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/*.cpp")
 set(OLD_GLOB
-  "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/1. Modül/modul1.cpp"
+  "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/main.cpp"
+  "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/modul1.cpp"
+  "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/modul2.cpp"
+  "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/modul3.cpp"
+  "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/modul4.cpp"
   "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/build/CMakeFiles/3.28.3/CompilerIdCXX/CMakeCXXCompilerId.cpp"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")

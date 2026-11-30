@@ -130,29 +130,125 @@ my_app/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/build
 .PHONY : my_app/fast
 
-1._Modül/modul1.o: 1._Modül/modul1.cpp.o
-.PHONY : 1._Modül/modul1.o
+Modüller_1-4/main.o: Modüller_1-4/main.cpp.o
+.PHONY : Modüller_1-4/main.o
 
 # target to build an object file
-1._Modül/modul1.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/1._Modül/modul1.cpp.o
-.PHONY : 1._Modül/modul1.cpp.o
+Modüller_1-4/main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/main.cpp.o
+.PHONY : Modüller_1-4/main.cpp.o
 
-1._Modül/modul1.i: 1._Modül/modul1.cpp.i
-.PHONY : 1._Modül/modul1.i
+Modüller_1-4/main.i: Modüller_1-4/main.cpp.i
+.PHONY : Modüller_1-4/main.i
 
 # target to preprocess a source file
-1._Modül/modul1.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/1._Modül/modul1.cpp.i
-.PHONY : 1._Modül/modul1.cpp.i
+Modüller_1-4/main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/main.cpp.i
+.PHONY : Modüller_1-4/main.cpp.i
 
-1._Modül/modul1.s: 1._Modül/modul1.cpp.s
-.PHONY : 1._Modül/modul1.s
+Modüller_1-4/main.s: Modüller_1-4/main.cpp.s
+.PHONY : Modüller_1-4/main.s
 
 # target to generate assembly for a file
-1._Modül/modul1.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/1._Modül/modul1.cpp.s
-.PHONY : 1._Modül/modul1.cpp.s
+Modüller_1-4/main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/main.cpp.s
+.PHONY : Modüller_1-4/main.cpp.s
+
+Modüller_1-4/modul1.o: Modüller_1-4/modul1.cpp.o
+.PHONY : Modüller_1-4/modul1.o
+
+# target to build an object file
+Modüller_1-4/modul1.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/modul1.cpp.o
+.PHONY : Modüller_1-4/modul1.cpp.o
+
+Modüller_1-4/modul1.i: Modüller_1-4/modul1.cpp.i
+.PHONY : Modüller_1-4/modul1.i
+
+# target to preprocess a source file
+Modüller_1-4/modul1.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/modul1.cpp.i
+.PHONY : Modüller_1-4/modul1.cpp.i
+
+Modüller_1-4/modul1.s: Modüller_1-4/modul1.cpp.s
+.PHONY : Modüller_1-4/modul1.s
+
+# target to generate assembly for a file
+Modüller_1-4/modul1.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/modul1.cpp.s
+.PHONY : Modüller_1-4/modul1.cpp.s
+
+Modüller_1-4/modul2.o: Modüller_1-4/modul2.cpp.o
+.PHONY : Modüller_1-4/modul2.o
+
+# target to build an object file
+Modüller_1-4/modul2.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/modul2.cpp.o
+.PHONY : Modüller_1-4/modul2.cpp.o
+
+Modüller_1-4/modul2.i: Modüller_1-4/modul2.cpp.i
+.PHONY : Modüller_1-4/modul2.i
+
+# target to preprocess a source file
+Modüller_1-4/modul2.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/modul2.cpp.i
+.PHONY : Modüller_1-4/modul2.cpp.i
+
+Modüller_1-4/modul2.s: Modüller_1-4/modul2.cpp.s
+.PHONY : Modüller_1-4/modul2.s
+
+# target to generate assembly for a file
+Modüller_1-4/modul2.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/modul2.cpp.s
+.PHONY : Modüller_1-4/modul2.cpp.s
+
+Modüller_1-4/modul3.o: Modüller_1-4/modul3.cpp.o
+.PHONY : Modüller_1-4/modul3.o
+
+# target to build an object file
+Modüller_1-4/modul3.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/modul3.cpp.o
+.PHONY : Modüller_1-4/modul3.cpp.o
+
+Modüller_1-4/modul3.i: Modüller_1-4/modul3.cpp.i
+.PHONY : Modüller_1-4/modul3.i
+
+# target to preprocess a source file
+Modüller_1-4/modul3.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/modul3.cpp.i
+.PHONY : Modüller_1-4/modul3.cpp.i
+
+Modüller_1-4/modul3.s: Modüller_1-4/modul3.cpp.s
+.PHONY : Modüller_1-4/modul3.s
+
+# target to generate assembly for a file
+Modüller_1-4/modul3.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/modul3.cpp.s
+.PHONY : Modüller_1-4/modul3.cpp.s
+
+Modüller_1-4/modul4.o: Modüller_1-4/modul4.cpp.o
+.PHONY : Modüller_1-4/modul4.o
+
+# target to build an object file
+Modüller_1-4/modul4.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/modul4.cpp.o
+.PHONY : Modüller_1-4/modul4.cpp.o
+
+Modüller_1-4/modul4.i: Modüller_1-4/modul4.cpp.i
+.PHONY : Modüller_1-4/modul4.i
+
+# target to preprocess a source file
+Modüller_1-4/modul4.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/modul4.cpp.i
+.PHONY : Modüller_1-4/modul4.cpp.i
+
+Modüller_1-4/modul4.s: Modüller_1-4/modul4.cpp.s
+.PHONY : Modüller_1-4/modul4.s
+
+# target to generate assembly for a file
+Modüller_1-4/modul4.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/my_app.dir/build.make CMakeFiles/my_app.dir/Modüller_1-4/modul4.cpp.s
+.PHONY : Modüller_1-4/modul4.cpp.s
 
 # Help Target
 help:
@@ -163,9 +259,21 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... my_app"
-	@echo "... 1._Modül/modul1.o"
-	@echo "... 1._Modül/modul1.i"
-	@echo "... 1._Modül/modul1.s"
+	@echo "... Modüller_1-4/main.o"
+	@echo "... Modüller_1-4/main.i"
+	@echo "... Modüller_1-4/main.s"
+	@echo "... Modüller_1-4/modul1.o"
+	@echo "... Modüller_1-4/modul1.i"
+	@echo "... Modüller_1-4/modul1.s"
+	@echo "... Modüller_1-4/modul2.o"
+	@echo "... Modüller_1-4/modul2.i"
+	@echo "... Modüller_1-4/modul2.s"
+	@echo "... Modüller_1-4/modul3.o"
+	@echo "... Modüller_1-4/modul3.i"
+	@echo "... Modüller_1-4/modul3.s"
+	@echo "... Modüller_1-4/modul4.o"
+	@echo "... Modüller_1-4/modul4.i"
+	@echo "... Modüller_1-4/modul4.s"
 .PHONY : help
 
 
