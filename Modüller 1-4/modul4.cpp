@@ -223,15 +223,6 @@ void modul4Menu() {
         }
     } while (secim != 0);
 
-// yalnizca modul4() fonksiyonunu ana menuden cagirma
-    int secim;
-    do {
-        cout << "\n  ------------------------------------------------------------\n";
-        cout << "  4. Modul 4: Graf & Kampus Rota Analizi\n";
-        cout << "  0. Cikis\n";
-        cout << "  Seciminiz: ";
-        if (!(cin >> secim)) { girdiTemizle(); secim = -1; continue; }
-        if (secim == 4) modul4();
-    } while (secim != 0);
-    return 0;
+//Alt menuden cikinca kalan satir sonu karakterleri temizler.
+     girdiTemizle();
 }
