@@ -33,7 +33,7 @@ struct Queue {
     QueueNode* rear;
 };
 
-// --- Kuyruk (Queue) Fonksiyonlari ---
+// Kuyruk (Queue) Fonksiyonlari
 void initQueue(Queue& q);
 bool isQueueEmpty(const Queue& q);
 void clearQueue(Queue& q);
