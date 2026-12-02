@@ -66,7 +66,7 @@ void displayStack(const StackNode* top) {
     }
 }
 
-// ==================== KUYRUK (QUEUE - FIFO) ====================
+//  KUYRUK 
 
 // Kuyrugu baslangicta bos hale getiriyoruz
 void initQueue(Queue& q) {
@@ -150,7 +150,7 @@ void displayQueue(const Queue& q) {
     }
 }
 
-// ==================== MODUL 2 MENUSU ====================
+//  MODUL 2 MENUSU 
 
 // Yigin ve kuyruk islemlerini tek menude toplayan fonksiyon
 void modul2Menu() {
