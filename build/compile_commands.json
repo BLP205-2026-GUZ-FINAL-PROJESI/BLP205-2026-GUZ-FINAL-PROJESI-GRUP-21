@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/build",
+  "command": "/usr/bin/c++  -I\"/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4\" -std=gnu++17 -o CMakeFiles/my_app.dir/Modüller_1-4/main.cpp.o -c \"/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/main.cpp\"",
+  "file": "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/main.cpp",
+  "output": "CMakeFiles/my_app.dir/Modüller_1-4/main.cpp.o"
+},
+{
+  "directory": "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/build",
+  "command": "/usr/bin/c++  -I\"/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4\" -std=gnu++17 -o CMakeFiles/my_app.dir/Modüller_1-4/modul1.cpp.o -c \"/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/modul1.cpp\"",
+  "file": "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/modul1.cpp",
+  "output": "CMakeFiles/my_app.dir/Modüller_1-4/modul1.cpp.o"
+},
+{
+  "directory": "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/build",
+  "command": "/usr/bin/c++  -I\"/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4\" -std=gnu++17 -o CMakeFiles/my_app.dir/Modüller_1-4/modul2.cpp.o -c \"/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/modul2.cpp\"",
+  "file": "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/modul2.cpp",
+  "output": "CMakeFiles/my_app.dir/Modüller_1-4/modul2.cpp.o"
+},
+{
+  "directory": "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/build",
+  "command": "/usr/bin/c++  -I\"/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4\" -std=gnu++17 -o CMakeFiles/my_app.dir/Modüller_1-4/modul3.cpp.o -c \"/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/modul3.cpp\"",
+  "file": "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/modul3.cpp",
+  "output": "CMakeFiles/my_app.dir/Modüller_1-4/modul3.cpp.o"
+},
+{
+  "directory": "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/build",
+  "command": "/usr/bin/c++  -I\"/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4\" -std=gnu++17 -o CMakeFiles/my_app.dir/Modüller_1-4/modul4.cpp.o -c \"/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/modul4.cpp\"",
+  "file": "/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4/modul4.cpp",
+  "output": "CMakeFiles/my_app.dir/Modüller_1-4/modul4.cpp.o"
+}
+]

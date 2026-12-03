@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21
+CXX_INCLUDES = -I"/workspaces/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-21/Modüller 1-4"
 
 CXX_FLAGS = -std=gnu++17
 
