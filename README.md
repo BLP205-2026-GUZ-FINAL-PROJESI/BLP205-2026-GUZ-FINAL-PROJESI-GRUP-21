@@ -9,7 +9,7 @@ Dosyalama şeklimiz modul#.cpp, modul#.h şemasını kullanır.
 
 main.cpp'ye dosyaları ve headerleri çalışmalarını bitiren arkadaşlarımız ekleyebilirler.
 
-derlemek için:
+derlemek için proje içinde açılan bir terminale:
 
 1. cd build
 2. make clean
